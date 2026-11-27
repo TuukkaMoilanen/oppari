@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "bq24210") (type "KiCad") (uri "${KIPRJMOD}/custom/bq24210/2026-10-29_14-02-10.kicad_sym") (options "") (descr ""))
+	(lib (name "SLW-1678105-6A-N-D") (type "KiCad") (uri "${KIPRJMOD}/custom/SLW-1678105/SLW-1678105-6A-N-D.kicad_sym") (options "") (descr ""))
+)
